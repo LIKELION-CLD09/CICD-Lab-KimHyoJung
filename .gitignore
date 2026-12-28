@@ -56,3 +56,7 @@ crash.log
 .terraform.lock.hcl
 override.tf
 override.tf.json
+
+cookie.txt
+lb-patch.json
+-Uri
